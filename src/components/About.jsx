@@ -14,6 +14,8 @@ const About = () => {
                         <p className='text-4xl font-medium text-gray-800' >10+</p>
                         <p>Years of Excellence</p>
                     </div>
+
+                    
                     <div>
                         <p className='text-4xl font-medium text-gray-800' >12+</p>
                         <p>Projected Completed</p>
